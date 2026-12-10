@@ -59,6 +59,8 @@ config:
       enabled: false
       # Optional. false = OS routing for Headscale (see headplane agent docs).
       # tailscaleNetns: false
+      # Agent hostinfo sync interval in milliseconds (default 180000).
+      # cache_ttl: 180000
     docker:
       enabled: false
     kubernetes:
