@@ -59,16 +59,8 @@ config:
       enabled: false
       # Optional. false = OS routing for Headscale (see headplane agent docs).
       # tailscaleNetns: false
-      # How often the agent refreshes node hostinfo (version, OS, etc.) from
-      # the tailnet, in milliseconds. Headplane's default is 180000 (3 min).
-      # Lower this if nodes update Tailscale often and you want the UI to
-      # track those versions faster.
-      cache_ttl: 180000
-      # Optional. Headscale user the agent creates its ephemeral pre-auth keys
-      # under. Must match an existing Headscale user.
-      # host_name: "headplane-agent"
-      # Optional. Where the agent stores its tsnet state across restarts.
-      # work_dir: "/var/lib/headplane/agent"
+      # Agent hostinfo sync interval in milliseconds (default 180000).
+      # cache_ttl: 180000
     docker:
       enabled: false
     kubernetes:

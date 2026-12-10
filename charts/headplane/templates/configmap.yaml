@@ -36,12 +36,6 @@ data:
         {{- if .Values.config.integration.agent.cache_ttl }}
         cache_ttl: {{ .Values.config.integration.agent.cache_ttl }}
         {{- end }}
-        {{- if hasKey .Values.config.integration.agent "host_name" }}
-        host_name: {{ .Values.config.integration.agent.host_name | quote }}
-        {{- end }}
-        {{- if hasKey .Values.config.integration.agent "work_dir" }}
-        work_dir: {{ .Values.config.integration.agent.work_dir | quote }}
-        {{- end }}
         {{- if hasKey .Values.config.integration.agent "tailscaleNetns" }}
         tailscale_netns: {{ .Values.config.integration.agent.tailscaleNetns }}
         {{- end }}
