@@ -26,10 +26,12 @@ jobs:
 
       - name: Bump chart version
         id: bump
+        env:
+          HEAD_COMMIT_MSG: ${{ github.event.head_commit.message }}
         run: |
           BEFORE="${{ github.event.before }}"
           AFTER="${{ github.sha }}"
-          MSG='${{ github.event.head_commit.message }}'
+          MSG="$HEAD_COMMIT_MSG"
           root_commit=$(git rev-list --max-parents=0 HEAD | tail -1)
 
           last_tag=$(git tag -l 'headplane-*' --sort=-v:refname | head -1)
