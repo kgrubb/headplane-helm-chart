@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-11
+
+### Added
+- expose cache_ttl ([#3](https://github.com/kgrubb/headplane-helm-chart/pull/3))
+
+### Fixed
+- pass head commit message via env in release bump step
+
+
+
 ## [0.3.1] - 2026-10-23
 
 ### Fixed
