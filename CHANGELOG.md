@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.3.3] - 2026-12-13
+
+### Fixed
+- bump Headplane app image to 0.8.3
+
+
+
 ## [0.3.2] - 2026-12-11
 
 ### Added
