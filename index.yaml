@@ -6,6 +6,46 @@ entries:
       artifacthub.io/containsSecurityUpdates: "false"
       artifacthub.io/images: |
         - name: headplane
+          image: ghcr.io/tale/headplane:0.8.4
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: support
+          url: https://github.com/kgrubb/headplane-helm-chart/issues
+        - name: source
+          url: https://github.com/kgrubb/headplane-helm-chart
+        - name: upstream
+          url: https://github.com/tale/headplane
+      artifacthub.io/prerelease: "false"
+    apiVersion: v2
+    appVersion: 0.8.4
+    created: "2026-12-27T05:21:31.482391536Z"
+    description: Helm chart for Headplane, the web UI for Headscale
+    digest: 350a5c96cfe6d70bff8a600739cb948ad697bb77819614b08811f5e0a3df89dd
+    home: https://headplane.net
+    icon: https://kgrubb.github.io/headplane-helm-chart/logo.svg
+    keywords:
+    - headplane
+    - headscale
+    - tailscale
+    - vpn
+    - wireguard
+    maintainers:
+    - email: 8471701+kgrubb@users.noreply.github.com
+      name: kgrubb
+      url: https://github.com/kgrubb
+    name: headplane
+    sources:
+    - https://github.com/tale/headplane
+    - https://github.com/kgrubb/headplane-helm-chart
+    type: application
+    urls:
+    - headplane-0.3.4.tgz
+    version: 0.3.4
+  - annotations:
+      artifacthub.io/category: networking
+      artifacthub.io/containsSecurityUpdates: "false"
+      artifacthub.io/images: |
+        - name: headplane
           image: ghcr.io/tale/headplane:0.8.3
       artifacthub.io/license: Apache-2.0
       artifacthub.io/links: |
@@ -447,4 +487,4 @@ entries:
     urls:
     - https://kgrubb.github.io/headplane-helm-chart/headplane-0.0.2.tgz
     version: 0.0.2
-generated: "2026-12-13T12:59:55.743638829Z"
+generated: "2026-12-27T05:21:31.482412754Z"
